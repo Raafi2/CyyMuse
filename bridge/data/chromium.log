@@ -1,0 +1,8 @@
+
+DevTools listening on ws://127.0.0.1:19220/devtools/browser/59d7bdcd-755b-4cec-93dd-8d754fe2f84c
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[10752:5324:1201/094516.896:ERROR:chrome\browser\ui\views\user_education\impl\browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.
+
+DevTools listening on ws://127.0.0.1:19220/devtools/browser/106464cc-d82f-425d-bbff-08978b16791c
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[4692:13780:1201/101851.194:ERROR:content\browser\gpu\gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=1
